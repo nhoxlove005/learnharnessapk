@@ -1,0 +1,6 @@
+{
+  "name": "LearnHarness",
+  "description": "An AI agent harness for learning — interactive lessons, practice sessions, FSRS flashcards, and a persistent knowledge graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
